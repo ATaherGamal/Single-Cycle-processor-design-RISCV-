@@ -1,0 +1,405 @@
+
+*** Running vivado
+    with args -log RISCV_Pipelined.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source RISCV_Pipelined.tcl
+
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Thu Jan  1 21:23:01 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source RISCV_Pipelined.tcl -notrace
+Command: synth_design -top RISCV_Pipelined -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 28024
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1075.867 ; gain = 536.641
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'MEMWB_RegWrite', assumed default net type 'wire' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:553]
+INFO: [Synth 8-11241] undeclared symbol 'MEMWB_RD', assumed default net type 'wire' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:554]
+INFO: [Synth 8-11241] undeclared symbol 'WB_WriteData', assumed default net type 'wire' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:554]
+WARNING: [Synth 8-8895] 'MEMWB_RegWrite' is already implicitly declared on line 553 [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:593]
+WARNING: [Synth 8-8895] 'MEMWB_RD' is already implicitly declared on line 554 [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:594]
+WARNING: [Synth 8-8895] 'WB_WriteData' is already implicitly declared on line 554 [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:596]
+INFO: [Synth 8-6157] synthesizing module 'RISCV_Pipelined' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:499]
+INFO: [Synth 8-6157] synthesizing module 'PC_Reg' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:171]
+INFO: [Synth 8-6155] done synthesizing module 'PC_Reg' (0#1) [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:171]
+INFO: [Synth 8-6157] synthesizing module 'InstMem' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:186]
+INFO: [Synth 8-6155] done synthesizing module 'InstMem' (0#1) [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:186]
+INFO: [Synth 8-6157] synthesizing module 'PipelineReg_IFID' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:229]
+INFO: [Synth 8-6155] done synthesizing module 'PipelineReg_IFID' (0#1) [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:229]
+INFO: [Synth 8-6157] synthesizing module 'ControlUnit' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:46]
+INFO: [Synth 8-6155] done synthesizing module 'ControlUnit' (0#1) [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:46]
+INFO: [Synth 8-6157] synthesizing module 'RegisterFile' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:129]
+INFO: [Synth 8-6155] done synthesizing module 'RegisterFile' (0#1) [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:129]
+INFO: [Synth 8-6157] synthesizing module 'ImmGen' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:152]
+INFO: [Synth 8-6155] done synthesizing module 'ImmGen' (0#1) [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:152]
+INFO: [Synth 8-6157] synthesizing module 'PipelineReg_IDEX' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:252]
+INFO: [Synth 8-6155] done synthesizing module 'PipelineReg_IDEX' (0#1) [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:252]
+INFO: [Synth 8-6157] synthesizing module 'ForwardingUnit' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:418]
+INFO: [Synth 8-6155] done synthesizing module 'ForwardingUnit' (0#1) [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:418]
+INFO: [Synth 8-6157] synthesizing module 'ALU' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ALU' (0#1) [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:6]
+INFO: [Synth 8-6157] synthesizing module 'PipelineReg_EXMEM' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:326]
+INFO: [Synth 8-6155] done synthesizing module 'PipelineReg_EXMEM' (0#1) [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:326]
+INFO: [Synth 8-6157] synthesizing module 'DataMem' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:211]
+INFO: [Synth 8-6085] Hierarchical reference on 'mem' stops possible memory inference [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:219]
+INFO: [Synth 8-6155] done synthesizing module 'DataMem' (0#1) [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:211]
+INFO: [Synth 8-6157] synthesizing module 'PipelineReg_MEMWB' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:379]
+INFO: [Synth 8-6155] done synthesizing module 'PipelineReg_MEMWB' (0#1) [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:379]
+INFO: [Synth 8-6157] synthesizing module 'HazardDetectionUnit' [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:455]
+INFO: [Synth 8-6155] done synthesizing module 'HazardDetectionUnit' (0#1) [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:455]
+INFO: [Synth 8-6085] Hierarchical reference on 'regs' stops possible memory inference [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:139]
+INFO: [Synth 8-6085] Hierarchical reference on 'mem' stops possible memory inference [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:219]
+INFO: [Synth 8-6155] done synthesizing module 'RISCV_Pipelined' (0#1) [E:/pipeline_hazard/pipeline_hazard.srcs/sources_1/new/ALU.v:499]
+WARNING: [Synth 8-7129] Port Address[2] in module DataMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Address[1] in module DataMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Address[0] in module DataMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instruction[19] in module ImmGen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instruction[18] in module ImmGen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instruction[17] in module ImmGen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instruction[16] in module ImmGen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instruction[15] in module ImmGen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instruction[14] in module ImmGen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instruction[13] in module ImmGen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instruction[12] in module ImmGen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[1] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[0] in module InstMem is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1259.539 ; gain = 720.312
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1259.539 ; gain = 720.312
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1259.539 ; gain = 720.312
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:27 ; elapsed = 00:00:30 . Memory (MB): peak = 1259.539 ; gain = 720.312
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   64 Bit       Adders := 1     
+	   3 Input   64 Bit       Adders := 1     
++---XORs : 
+	   2 Input     64 Bit         XORs := 1     
++---Registers : 
+	               64 Bit    Registers := 300   
+	               32 Bit    Registers := 1     
+	                5 Bit    Registers := 5     
+	                4 Bit    Registers := 1     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 13    
++---Muxes : 
+	   2 Input   64 Bit        Muxes := 11    
+	   3 Input   64 Bit        Muxes := 2     
+	  16 Input   32 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 3     
+	   2 Input    4 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 2     
+	   7 Input    3 Bit        Muxes := 1     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5546] ROM "aluCtrl_r" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "aluCtrl_r" won't be mapped to RAM because it is too sparse
+WARNING: [Synth 8-7129] Port Instruction[19] in module ImmGen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instruction[18] in module ImmGen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instruction[17] in module ImmGen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instruction[16] in module ImmGen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instruction[15] in module ImmGen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instruction[14] in module ImmGen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instruction[13] in module ImmGen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instruction[12] in module ImmGen is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[63] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[62] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[61] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[60] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[59] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[58] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[57] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[56] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[55] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[54] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[53] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[52] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[51] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[50] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[49] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[48] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[47] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[46] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[45] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[44] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[43] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[42] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[41] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[40] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[39] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[38] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[37] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[36] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[35] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[34] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[33] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[32] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[31] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[30] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[29] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[28] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[27] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[26] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[25] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[24] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[23] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[22] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[21] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[20] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[19] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[18] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[17] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[16] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[15] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[14] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[13] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[12] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[11] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[10] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[9] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[8] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[7] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[6] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[1] in module InstMem is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Addr[0] in module InstMem is either unconnected or has no load
+INFO: [Synth 8-3886] merging instance 'if_id/Instr_out_reg[31]' (FDCE) to 'if_id/Instr_out_reg[2]'
+INFO: [Synth 8-3886] merging instance 'if_id/Instr_out_reg[29]' (FDCE) to 'if_id/Instr_out_reg[2]'
+INFO: [Synth 8-3886] merging instance 'if_id/Instr_out_reg[28]' (FDCE) to 'if_id/Instr_out_reg[2]'
+INFO: [Synth 8-3886] merging instance 'if_id/Instr_out_reg[0]' (FDPE) to 'if_id/Instr_out_reg[1]'
+INFO: [Synth 8-3886] merging instance 'if_id/Instr_out_reg[2]' (FDCE) to 'if_id/Instr_out_reg[3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\if_id/Instr_out_reg[3] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\if_id/Instr_out_reg[1] )
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[63]' (FDC) to 'id_ex/Imm_out_reg[12]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[12]' (FDC) to 'id_ex/Imm_out_reg[13]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[13]' (FDC) to 'id_ex/Imm_out_reg[14]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[14]' (FDC) to 'id_ex/Imm_out_reg[15]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[15]' (FDC) to 'id_ex/Imm_out_reg[16]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[16]' (FDC) to 'id_ex/Imm_out_reg[17]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[17]' (FDC) to 'id_ex/Imm_out_reg[18]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[18]' (FDC) to 'id_ex/Imm_out_reg[19]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[19]' (FDC) to 'id_ex/Imm_out_reg[20]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[20]' (FDC) to 'id_ex/Imm_out_reg[21]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[21]' (FDC) to 'id_ex/Imm_out_reg[22]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[22]' (FDC) to 'id_ex/Imm_out_reg[23]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[23]' (FDC) to 'id_ex/Imm_out_reg[24]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[24]' (FDC) to 'id_ex/Imm_out_reg[25]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[25]' (FDC) to 'id_ex/Imm_out_reg[26]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[26]' (FDC) to 'id_ex/Imm_out_reg[27]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[27]' (FDC) to 'id_ex/Imm_out_reg[28]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[28]' (FDC) to 'id_ex/Imm_out_reg[29]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[29]' (FDC) to 'id_ex/Imm_out_reg[30]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[30]' (FDC) to 'id_ex/Imm_out_reg[31]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[31]' (FDC) to 'id_ex/Imm_out_reg[32]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[32]' (FDC) to 'id_ex/Imm_out_reg[33]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[33]' (FDC) to 'id_ex/Imm_out_reg[34]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[34]' (FDC) to 'id_ex/Imm_out_reg[35]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[35]' (FDC) to 'id_ex/Imm_out_reg[36]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[36]' (FDC) to 'id_ex/Imm_out_reg[37]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[37]' (FDC) to 'id_ex/Imm_out_reg[38]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[38]' (FDC) to 'id_ex/Imm_out_reg[39]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[39]' (FDC) to 'id_ex/Imm_out_reg[40]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[40]' (FDC) to 'id_ex/Imm_out_reg[41]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[41]' (FDC) to 'id_ex/Imm_out_reg[42]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[42]' (FDC) to 'id_ex/Imm_out_reg[43]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[43]' (FDC) to 'id_ex/Imm_out_reg[44]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[44]' (FDC) to 'id_ex/Imm_out_reg[45]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[45]' (FDC) to 'id_ex/Imm_out_reg[46]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[46]' (FDC) to 'id_ex/Imm_out_reg[47]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[47]' (FDC) to 'id_ex/Imm_out_reg[48]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[48]' (FDC) to 'id_ex/Imm_out_reg[49]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[49]' (FDC) to 'id_ex/Imm_out_reg[50]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[50]' (FDC) to 'id_ex/Imm_out_reg[51]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[51]' (FDC) to 'id_ex/Imm_out_reg[52]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[52]' (FDC) to 'id_ex/Imm_out_reg[53]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[53]' (FDC) to 'id_ex/Imm_out_reg[54]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[54]' (FDC) to 'id_ex/Imm_out_reg[55]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[55]' (FDC) to 'id_ex/Imm_out_reg[56]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[56]' (FDC) to 'id_ex/Imm_out_reg[57]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[57]' (FDC) to 'id_ex/Imm_out_reg[58]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[58]' (FDC) to 'id_ex/Imm_out_reg[59]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[59]' (FDC) to 'id_ex/Imm_out_reg[60]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[60]' (FDC) to 'id_ex/Imm_out_reg[61]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[61]' (FDC) to 'id_ex/Imm_out_reg[62]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\id_ex/ALUControl_out_reg[3] )
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[8]' (FDC) to 'id_ex/Imm_out_reg[9]'
+INFO: [Synth 8-3886] merging instance 'id_ex/ALUControl_out_reg[3]' (FDC) to 'id_ex/Imm_out_reg[9]'
+INFO: [Synth 8-3886] merging instance 'id_ex/Imm_out_reg[9]' (FDC) to 'id_ex/Imm_out_reg[62]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\id_ex/Imm_out_reg[62] )
+INFO: [Synth 8-3886] merging instance 'id_ex/MemToReg_out_reg' (FDC) to 'id_ex/MemRead_out_reg'
+INFO: [Synth 8-3886] merging instance 'ex_mem/MemToReg_out_reg' (FDC) to 'ex_mem/MemRead_out_reg'
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:50 ; elapsed = 00:02:46 . Memory (MB): peak = 1440.152 ; gain = 900.926
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:51 ; elapsed = 00:02:47 . Memory (MB): peak = 1476.512 ; gain = 937.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:54 ; elapsed = 00:02:57 . Memory (MB): peak = 1485.496 ; gain = 946.270
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:00 ; elapsed = 00:03:03 . Memory (MB): peak = 1699.355 ; gain = 1160.129
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:00 ; elapsed = 00:03:03 . Memory (MB): peak = 1699.355 ; gain = 1160.129
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:01 ; elapsed = 00:03:04 . Memory (MB): peak = 1722.027 ; gain = 1182.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:02 ; elapsed = 00:03:04 . Memory (MB): peak = 1722.027 ; gain = 1182.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:03 ; elapsed = 00:03:05 . Memory (MB): peak = 1722.027 ; gain = 1182.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:03 ; elapsed = 00:03:06 . Memory (MB): peak = 1722.027 ; gain = 1182.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    48|
+|3     |LUT2   |   207|
+|4     |LUT3   |  5107|
+|5     |LUT4   |   242|
+|6     |LUT5   |  1679|
+|7     |LUT6   | 18599|
+|8     |MUXF7  |  2687|
+|9     |MUXF8  |  1152|
+|10    |FDCE   |   846|
+|11    |FDPE   |     1|
+|12    |FDRE   | 18432|
+|13    |IBUF   |     2|
+|14    |OBUF   |   384|
++------+-------+------+
+
+Report Instance Areas: 
++------+---------+------------------+------+
+|      |Instance |Module            |Cells |
++------+---------+------------------+------+
+|1     |top      |                  | 49387|
+|2     |  dm     |DataMem           | 23872|
+|3     |  alu    |ALU               |    46|
+|4     |  ex_mem |PipelineReg_EXMEM | 17789|
+|5     |  id_ex  |PipelineReg_IDEX  |   528|
+|6     |  if_id  |PipelineReg_IFID  |    87|
+|7     |  mem_wb |PipelineReg_MEMWB |  2793|
+|8     |  pc     |PC_Reg            |    45|
+|9     |  rf     |RegisterFile      |  3840|
++------+---------+------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:03 ; elapsed = 00:03:06 . Memory (MB): peak = 1722.027 ; gain = 1182.801
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 84 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:03 ; elapsed = 00:03:06 . Memory (MB): peak = 1722.027 ; gain = 1182.801
+Synthesis Optimization Complete : Time (s): cpu = 00:02:03 ; elapsed = 00:03:06 . Memory (MB): peak = 1722.027 ; gain = 1182.801
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.480 . Memory (MB): peak = 1803.465 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 3887 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1946.105 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 4edd5ad1
+INFO: [Common 17-83] Releasing license: Synthesis
+113 Infos, 84 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:12 ; elapsed = 00:03:17 . Memory (MB): peak = 1946.105 ; gain = 1413.809
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.042 . Memory (MB): peak = 1946.105 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'E:/pipeline_hazard/pipeline_hazard.runs/synth_1/RISCV_Pipelined.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file RISCV_Pipelined_utilization_synth.rpt -pb RISCV_Pipelined_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Jan  1 21:26:28 2026...

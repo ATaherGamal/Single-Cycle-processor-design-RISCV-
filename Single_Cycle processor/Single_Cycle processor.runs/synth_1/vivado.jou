@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Jan  1 21:13:46 2026
+# Process ID         : 28244
+# Current directory  : E:/Single_Cycle processor/Single_Cycle processor.runs/synth_1
+# Command line       : vivado.exe -log RISCV_Single.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source RISCV_Single.tcl
+# Log file           : E:/Single_Cycle processor/Single_Cycle processor.runs/synth_1/RISCV_Single.vds
+# Journal file       : E:/Single_Cycle processor/Single_Cycle processor.runs/synth_1\vivado.jou
+# Running On         : LAPTOP-JFUS08OH
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12700H
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 16781 MB
+# Swap memory        : 10200 MB
+# Total Virtual      : 26982 MB
+# Available Virtual  : 2545 MB
+#-----------------------------------------------------------
+source RISCV_Single.tcl -notrace
